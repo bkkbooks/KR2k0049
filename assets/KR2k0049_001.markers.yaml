@@ -41,6 +41,7 @@ markers:
 
       ', id: KR2k0049_krp_001-bkkkrnewl7}
   - {type: line-break, offset: 88, content: '', id: KR2k0049_WYG_001-1a08}
+  - {type: substitution, offset: 105, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20786}}
   - {type: 'kr:newline', offset: 109, content: '
 
       ', id: KR2k0049_krp_001-bkkkrnewl8}
@@ -431,4 +432,4 @@ markers:
 
       ', id: KR2k0049_krp_001-bkkkrnewl110}
   back: []
-hash: sha256:0010b020cba249274c98b5729d9b14c1f30dc756d33638044147f7d005d93251
+hash: sha256:ee727e0a255e36f576c158a422ba1bbc479196375490c120b4d3a808f9fe1d71
