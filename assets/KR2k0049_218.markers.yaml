@@ -19,6 +19,7 @@ markers:
   - {type: line-break, offset: 9, content: '', id: KR2k0049_WYG_218-1a03}
   - {type: indent, offset: 9, content: 　　, id: KR2k0049_krp_218-bkkind2}
   - {type: punctuation, offset: 11, content: (, id: KR2k0049_krp_218-bkkpn1}
+  - {type: voice, offset: 11, length: 8, name: note, id: n1}
   - {type: punctuation, offset: 13, content: /, id: KR2k0049_krp_218-bkkpn2}
   - {type: punctuation, offset: 14, content: ), id: KR2k0049_krp_218-bkkpn3}
   - {type: indent, offset: 14, content: 　, id: KR2k0049_krp_218-bkkind3}
@@ -2438,6 +2439,7 @@ markers:
   - {type: line-break, offset: 9154, content: '', id: KR2k0049_WYG_218-30a08}
   - {type: indent, offset: 9154, content: 　　, id: KR2k0049_krp_218-bkkind61}
   - {type: punctuation, offset: 9158, content: (, id: KR2k0049_krp_218-bkkpn7}
+  - {type: voice, offset: 9158, length: 24, name: note, id: n2}
   - {type: punctuation, offset: 9170, content: /, id: KR2k0049_krp_218-bkkpn8}
   - {type: substitution, offset: 9178, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: punctuation, offset: 9182, content: ), id: KR2k0049_krp_218-bkkpn9}
@@ -2510,6 +2512,7 @@ markers:
   - {type: line-break, offset: 9394, content: '', id: KR2k0049_WYG_218-31a04}
   - {type: indent, offset: 9394, content: 　　, id: KR2k0049_krp_218-bkkind64}
   - {type: punctuation, offset: 9398, content: (, id: KR2k0049_krp_218-bkkpn10}
+  - {type: voice, offset: 9398, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 9400, content: /, id: KR2k0049_krp_218-bkkpn11}
   - {type: punctuation, offset: 9402, content: ), id: KR2k0049_krp_218-bkkpn12}
   - {type: 'kr:newline', offset: 9402, content: '
@@ -2567,6 +2570,7 @@ markers:
   - {type: line-break, offset: 9596, content: '', id: KR2k0049_WYG_218-31b07}
   - {type: indent, offset: 9596, content: 　　, id: KR2k0049_krp_218-bkkind65}
   - {type: punctuation, offset: 9600, content: (, id: KR2k0049_krp_218-bkkpn13}
+  - {type: voice, offset: 9600, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 9602, content: /, id: KR2k0049_krp_218-bkkpn14}
   - {type: punctuation, offset: 9604, content: ), id: KR2k0049_krp_218-bkkpn15}
   - {type: 'kr:newline', offset: 9604, content: '
@@ -2629,6 +2633,7 @@ markers:
   - {type: line-break, offset: 9814, content: '', id: KR2k0049_WYG_218-32b02}
   - {type: indent, offset: 9814, content: 　　, id: KR2k0049_krp_218-bkkind66}
   - {type: punctuation, offset: 9819, content: (, id: KR2k0049_krp_218-bkkpn16}
+  - {type: voice, offset: 9819, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 9821, content: /, id: KR2k0049_krp_218-bkkpn17}
   - {type: punctuation, offset: 9823, content: ), id: KR2k0049_krp_218-bkkpn18}
   - {type: 'kr:newline', offset: 9823, content: '
@@ -2688,6 +2693,7 @@ markers:
   - {type: line-break, offset: 10026, content: '', id: KR2k0049_WYG_218-33a05}
   - {type: indent, offset: 10026, content: 　　, id: KR2k0049_krp_218-bkkind67}
   - {type: punctuation, offset: 10031, content: (, id: KR2k0049_krp_218-bkkpn19}
+  - {type: voice, offset: 10031, length: 4, name: note, id: n6}
   - {type: punctuation, offset: 10033, content: /, id: KR2k0049_krp_218-bkkpn20}
   - {type: punctuation, offset: 10035, content: ), id: KR2k0049_krp_218-bkkpn21}
   - {type: 'kr:newline', offset: 10035, content: '
@@ -2722,6 +2728,7 @@ markers:
   - {type: line-break, offset: 10122, content: '', id: KR2k0049_WYG_218-33b03}
   - {type: indent, offset: 10122, content: 　　, id: KR2k0049_krp_218-bkkind68}
   - {type: punctuation, offset: 10127, content: (, id: KR2k0049_krp_218-bkkpn22}
+  - {type: voice, offset: 10127, length: 4, name: note, id: n7}
   - {type: punctuation, offset: 10129, content: /, id: KR2k0049_krp_218-bkkpn23}
   - {type: punctuation, offset: 10131, content: ), id: KR2k0049_krp_218-bkkpn24}
   - {type: 'kr:newline', offset: 10131, content: '
@@ -3913,4 +3920,4 @@ markers:
 
       ', id: KR2k0049_krp_218-bkkkrnewl845}
   back: []
-hash: sha256:0aa924874d6617cfd26ff5d9b2c5c5692443d7bf7d6bf6cec3a10d61c61b8851
+hash: sha256:e8aa96cedef9ca424a2fd4db63b59f1634e35738df169dc749bb8362e737aeba

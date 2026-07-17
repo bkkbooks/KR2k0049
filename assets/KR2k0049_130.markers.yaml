@@ -18,6 +18,7 @@ markers:
   - {type: line-break, offset: 9, content: '', id: KR2k0049_WYG_130-1a03}
   - {type: indent, offset: 9, content: 　　, id: KR2k0049_krp_130-bkkind2}
   - {type: punctuation, offset: 11, content: (, id: KR2k0049_krp_130-bkkpn1}
+  - {type: voice, offset: 11, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 13, content: /, id: KR2k0049_krp_130-bkkpn2}
   - {type: punctuation, offset: 13, content: ), id: KR2k0049_krp_130-bkkpn3}
   - {type: 'kr:newline', offset: 13, content: '
@@ -4082,6 +4083,7 @@ markers:
   - {type: line-break, offset: 13252, content: '', id: KR2k0049_WYG_130-44a02}
   - {type: indent, offset: 13252, content: 　　, id: KR2k0049_krp_130-bkkind640}
   - {type: punctuation, offset: 13261, content: (, id: KR2k0049_krp_130-bkkpn4}
+  - {type: voice, offset: 13261, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 13264, content: /, id: KR2k0049_krp_130-bkkpn5}
   - {type: substitution, offset: 13265, original: 𫝊, replacement: 傳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0216}}
   - {type: punctuation, offset: 13267, content: ), id: KR2k0049_krp_130-bkkpn6}
@@ -5626,6 +5628,7 @@ markers:
   - {type: line-break, offset: 18340, content: '', id: KR2k0049_WYG_130-60a07}
   - {type: indent, offset: 18340, content: 　, id: KR2k0049_krp_130-bkkind887}
   - {type: punctuation, offset: 18346, content: (, id: KR2k0049_krp_130-bkkpn7}
+  - {type: voice, offset: 18346, length: 10, name: note, id: n3}
   - {type: punctuation, offset: 18351, content: /, id: KR2k0049_krp_130-bkkpn8}
   - {type: punctuation, offset: 18356, content: ), id: KR2k0049_krp_130-bkkpn9}
   - {type: 'kr:newline', offset: 18356, content: '
@@ -5681,4 +5684,4 @@ markers:
 
       ', id: KR2k0049_krp_130-bkkkrnewl1079}
   back: []
-hash: sha256:c057fad934a28bf8699526d452b11275b1ae30e177940e858ddb5900894a62be
+hash: sha256:2a0a12a01ed69c6b22b71aa19804dd40745acd255505b4fad90f0972f34a8bb8

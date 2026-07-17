@@ -18,6 +18,7 @@ markers:
   - {type: line-break, offset: 8, content: '', id: KR2k0049_WYG_205-1a03}
   - {type: indent, offset: 8, content: 　　, id: KR2k0049_krp_205-bkkind2}
   - {type: punctuation, offset: 10, content: (, id: KR2k0049_krp_205-bkkpn1}
+  - {type: voice, offset: 10, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 12, content: /, id: KR2k0049_krp_205-bkkpn2}
   - {type: punctuation, offset: 13, content: ), id: KR2k0049_krp_205-bkkpn3}
   - {type: indent, offset: 13, content: 　, id: KR2k0049_krp_205-bkkind3}
@@ -1130,6 +1131,7 @@ markers:
   - {type: indent, offset: 4325, content: 　　, id: KR2k0049_krp_205-bkkind24}
   - {type: substitution, offset: 4325, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 4329, content: (, id: KR2k0049_krp_205-bkkpn7}
+  - {type: voice, offset: 4329, length: 29, name: note, id: n2}
   - {type: substitution, offset: 4334, original: 烟, replacement: 煙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17207}}
   - {type: substitution, offset: 4341, original: 塚, replacement: 冢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18268}}
   - {type: punctuation, offset: 4344, content: /, id: KR2k0049_krp_205-bkkpn8}
@@ -4001,4 +4003,4 @@ markers:
 
       ', id: KR2k0049_krp_205-bkkkrnewl863}
   back: []
-hash: sha256:50a46d02c8680ccc3ab991e42b9941d647f48d4d61e2a3ce15c968b087bbffe3
+hash: sha256:1bea3c01f2a3ffab170b822620f35252427c2a4b15185ba50ef1de60f712712d
